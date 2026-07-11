@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>maria.dev — portfólio dark sticker</title>
+    <meta name="description"
+        content="Portfólio de desenvolvimento web e UI com estética dark sticker: colagem, sketchbook, rabiscos e underground digital.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../pages/style.css">
+</head>
+
+<body data-theme="dark">
+
+    <!-- ============ NAVBAR ============ -->
+    <header class="nav">
+        <div class="nav-inner">
+            <a href="#topo" class="logo">Maria Clara De Jesus</a>
+            <button class="burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="navLinks">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre">sobre</a></li>
+                <li><a href="#projetos">projetos</a></li>
+                <li><a href="#skills">skills</a></li>
+                <li><a href="#jornada">jornada</a></li>
+                <li><a href="#processo">processo</a></li>
+                <li><a href="#contato">contato</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Alternar entre modo escuro e claro"
+                    aria-pressed="false">☀️</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="topo">
+
+        <!-- ============ HERO ============ -->
+        <section class="hero">
+            <div class="wrap hero-inner">
+                <div>
+                    <span class="hero-eyebrow"><span class="dot-live"></span> disponível pra novos projetos</span>
+                    <h1><span class="glitch" data-text="Criando interfaces">Criando interfaces</span><br>com identidade.
+                    </h1>
+                    <p class="lead">sites, sistemas e experiências digitais fora do óbvio. desenvolvidos com código
+                        sólido e uma estética que não se parece com nenhum template por aí.</p>
+                    <div class="hero-ctas">
+                        <a href="#projetos" class="btn btn-primary">ver projetos ↴</a>
+                        <a href="#contato" class="btn btn-secondary">bora conversar</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="sticker-board">
+                        <div class="hazard tl"></div>
+                        <div class="hazard br"></div>
+                        <div class="avatar-sticker" role="img"
+                            aria-label="Ilustração estilo sticker escuro representando a Maria, desenvolvedora">🖤💻
+                        </div>
+                        <span class="sticker-label s1">dev criativa</span>
+                        <span class="sticker-label s2">front-end</span>
+                        <span class="sticker-label s3">est. 2023</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROJETOS ============ -->
+        <section id="projetos">
+            <div class="wrap">
+                <span class="eyebrow">// recortes de projeto</span>
+                <h2 class="section-title">projetos que saíram do <mark>caos</mark> e viraram produto.</h2>
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-preview" role="img"
+                            aria-label="Ilustração representando o projeto Encanto Pet, um e-commerce para pet shop">🐾
+                        </div>
+                        <h3>Encanto Pet</h3>
+                        <p>e-commerce acadêmico completo pra pet shop: autenticação, CRUD de produtos, favoritos,
+                            categorias, carrinho e painel admin separado da loja.</p>
+                        <div class="project-tags">
+                            <span class="tag b1">Laravel</span>
+                            <span class="tag b2">MySQL</span>
+                            <span class="tag b3">Blade</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">código-fonte ↗</a>
+                            <a href="#">ver online ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-preview" role="img"
+                            aria-label="Ilustração representando o projeto de exploração da PokéAPI">🎮</div>
+                        <h3>Pokédex Interativa</h3>
+                        <p>front-end consumindo a PokéAPI com busca, filtros por tipo e uma tela de detalhes construída
+                            pra ser rápida e direta.</p>
+                        <div class="project-tags">
+                            <span class="tag b4">JavaScript</span>
+                            <span class="tag b5">API REST</span>
+                            <span class="tag b1">CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">código-fonte ↗</a>
+                            <a href="#">ver online ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-preview" role="img"
+                            aria-label="Ilustração representando o projeto de marketplace universitário UniBag">🛍️
+                        </div>
+                        <h3>UniBag — Mercado</h3>
+                        <p>marketplace em grupo pensado pra estudantes: cadastro com CPF e endereço, carrinho
+                            persistente e identidade visual própria.</p>
+                        <div class="project-tags">
+                            <span class="tag b2">PHP</span>
+                            <span class="tag b3">MySQL</span>
+                            <span class="tag b5">UI própria</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">código-fonte ↗</a>
+                            <a href="#">ver online ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-preview" role="img"
+                            aria-label="Ilustração representando o projeto de banco de dados da Clínica Vida">🩺</div>
+                        <h3>Clínica Vida</h3>
+                        <p>modelagem de banco de dados pra clínica: pacientes, agendamentos e relatórios, com visual
+                            limpo por propósito.</p>
+                        <div class="project-tags">
+                            <span class="tag b1">SQLite</span>
+                            <span class="tag b4">SQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">código-fonte ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SOBRE ============ -->
+        <section id="sobre">
+            <div class="wrap about-grid">
+                <div class="about-photo" role="img"
+                    aria-label="Ilustração escura representando a Maria trabalhando no computador">💻</div>
+                <div class="about-text">
+                    <span class="eyebrow">// sobre mim</span>
+                    <h2 class="section-title">tem uma ideia? <mark>bora transformar</mark> em tela.</h2>
+                    <p>Sou a <strong>Maria</strong>, tenho 19 anos, sou de São Paulo e construo interfaces entre aula,
+                        código e um caderno cheio de anotação técnica. Hoje atuo como <strong>Jovem Aprendiz em
+                            tecnologia</strong>, apoiando automações com Power Platform, e curso <strong>Sistemas para
+                            Internet</strong>.</p>
+                    <p>Gosto de projetos que unem função e identidade forte — interface que funciona bem, mas também
+                        carrega uma assinatura visual própria. Trabalho com HTML, CSS, JavaScript, TypeScript, PHP,
+                        Laravel, Vue, SQL e Power BI, sempre transformando ideia solta em produto que faz sentido pra
+                        quem usa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section id="skills">
+            <div class="wrap">
+                <span class="eyebrow">// stack</span>
+                <h2 class="section-title">minhas <mark>ferramentas</mark> de criação e código.</h2>
+                <div class="skills-grid">
+                    <div class="skill-sticker"><span class="emoji">🟨</span>JavaScript</div>
+                    <div class="skill-sticker"><span class="emoji">🔷</span>TypeScript</div>
+                    <div class="skill-sticker"><span class="emoji">🎨</span>HTML & CSS</div>
+                    <div class="skill-sticker"><span class="emoji">🐘</span>PHP</div>
+                    <div class="skill-sticker"><span class="emoji">🔺</span>Laravel</div>
+                    <div class="skill-sticker"><span class="emoji">💚</span>Vue + Pinia</div>
+                    <div class="skill-sticker"><span class="emoji">🗄️</span>SQL / MySQL</div>
+                    <div class="skill-sticker"><span class="emoji">📦</span>SQLite</div>
+                    <div class="skill-sticker"><span class="emoji">🌿</span>Git & GitHub</div>
+                    <div class="skill-sticker"><span class="emoji">📊</span>Power BI</div>
+                    <div class="skill-sticker"><span class="emoji">⚙️</span>Power Platform</div>
+                    <div class="skill-sticker"><span class="emoji">✏️</span>UI criativa</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ JORNADA ============ -->
+        <section id="jornada">
+            <div class="wrap">
+                <span class="eyebrow">// linha do tempo</span>
+                <h2 class="section-title">minha <mark>jornada</mark> até aqui</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2023</span>
+                        <h3>Auxiliar Administrativo — CNCServ</h3>
+                        <p>primeiros passos no mundo profissional, organizando processos e aprendendo o valor da rotina
+                            bem estruturada.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2024</span>
+                        <h3>Estágio em Comunicação — Aval Toledo Piza</h3>
+                        <p>atuação com comunicação, aproximando o lado técnico do lado criativo — e confirmando a
+                            vontade de migrar pra tecnologia.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">fev/2025</span>
+                        <h3>Início — Sistemas para Internet, Senac</h3>
+                        <p>início da graduação, aprofundando lógica de programação, banco de dados e desenvolvimento web
+                            full-stack.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">mai/2025 — hoje</span>
+                        <h3>Jovem Aprendiz em Tecnologia — Kantar IBOPE Media</h3>
+                        <p>atuação com automações, incluindo Power Platform, unindo o que aprendo na faculdade com
+                            problemas reais do dia a dia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROCESSO CRIATIVO ============ -->
+        <section id="processo">
+            <div class="wrap">
+                <span class="eyebrow">// do rascunho ao deploy</span>
+                <h2 class="section-title">meu <mark>processo</mark> criativo</h2>
+                <div class="process-grid">
+                    <div class="process-card">
+                        <div class="process-num">01</div>
+                        <h3>ideia</h3>
+                        <p>anotação rápida, sem filtro — o problema real antes da solução bonita.</p>
+                    </div>
+                    <div class="process-card">
+                        <div class="process-num">02</div>
+                        <h3>rascunho</h3>
+                        <p>wireframes e referências soltas, só pra entender o fluxo da interface.</p>
+                    </div>
+                    <div class="process-card">
+                        <div class="process-num">03</div>
+                        <h3>protótipo</h3>
+                        <p>a ideia ganha cor, tipografia e a primeira versão clicável.</p>
+                    </div>
+                    <div class="process-card">
+                        <div class="process-num">04</div>
+                        <h3>código</h3>
+                        <p>hora de transformar o desenho em componente, rota e banco de dados de verdade.</p>
+                    </div>
+                    <div class="process-card">
+                        <div class="process-num">05</div>
+                        <h3>deploy</h3>
+                        <p>testes, ajustes finos e o projeto no ar — pronto pra ser usado de verdade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTATO ============ -->
+        <section id="contato">
+            <div class="wrap">
+                <span class="eyebrow">// fala comigo</span>
+                <h2 class="section-title">tem uma ideia? <mark>bora colar</mark></h2>
+                <div class="contact-box">
+                    <div>
+                        <p class="contact-note">Me conta sobre seu projeto, ideia ou vaga — respondo rápido. Também dá
+                            pra me achar direto nas redes aqui do lado.</p>
+                        <div class="contact-socials">
+                            <a class="social-chip" href="#">GitHub</a>
+                            <a class="social-chip" href="#">LinkedIn</a>
+                            <a class="social-chip" href="#">E-mail</a>
+                        </div>
+                    </div>
+                    <form id="contactForm" novalidate>
+                        <div class="field">
+                            <label for="nome">nome</label>
+                            <input type="text" id="nome" name="nome" required autocomplete="name">
+                        </div>
+                        <div class="field">
+                            <label for="email">e-mail</label>
+                            <input type="email" id="email" name="email" required autocomplete="email">
+                        </div>
+                        <div class="field">
+                            <label for="mensagem">mensagem</label>
+                            <textarea id="mensagem" name="mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">enviar mensagem</button>
+                        <p class="status-msg" id="formStatus" role="status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="wrap">
+            <div class="brand-line">feito com código, colagem e uma boa dose de identidade.</div>
+            <div class="small">© 2026 Maria — todos os direitos e rabiscos reservados.</div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
